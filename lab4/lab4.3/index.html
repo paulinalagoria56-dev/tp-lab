@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Uso Tecnológico</title>
+</head>
+<body>
+
+    <h1>Encuesta sobre Tecnología en los Estudiantes</h1>
+
+    <form action="#" method="POST">
+
+        <fieldset>
+            <legend>Perfil del Estudiante</legend>
+            <p>
+                <label for="estudiante">Nombre del estudiante:</label>
+                <input type="text" id="estudiante" name="estudiante" required>
+            </p>
+            <p>
+                <label for="edad_estudiante">Edad:</label>
+                <input type="number" id="edad_estudiante" name="edad_estudiante" required>
+            </p>
+            <p>
+                <label for="curso_estudiante">Curso:</label>
+                <input type="text" id="curso_estudiante" name="curso_estudiante" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Consumo Tecnológico</legend>
+            
+            <p>Dispositivo que usa con mayor frecuencia:</p>
+            <label>
+                <input type="radio" name="dispositivo" value="computadora" required> Computadora
+            </label><br>
+            <label>
+                <input type="radio" name="dispositivo" value="celular"> Celular
+            </label><br>
+            <label>
+                <input type="radio" name="dispositivo" value="tablet"> Tablet
+            </label>
+
+            <p>Actividades que realiza con tecnología:</p>
+            <label>
+                <input type="checkbox" name="actividades" value="estudiar"> Estudiar
+            </label><br>
+            <label>
+                <input type="checkbox" name="actividades" value="jugar"> Jugar
+            </label><br>
+            <label>
+                <input type="checkbox" name="actividades" value="redes"> Redes sociales
+            </label><br>
+            <label>
+                <input type="checkbox" name="actividades" value="programar"> Programar
+            </label><br>
+            <label>
+                <input type="checkbox" name="actividades" value="videos"> Ver videos
+            </label>
+
+            <p>
+                <label for="horas">Horas promedio de uso por día:</label>
+                <select id="horas" name="horas" required>
+                    <option value="" disabled selected>Seleccione una opción...</option>
+                    <option value="menos_1">Menos de 1 hora</option>
+                    <option value="1_3">1 a 3 horas</option>
+                    <option value="3_5">3 a 5 horas</option>
+                    <option value="mas_5">Más de 5 horas</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Opinión Académica</legend>
+            <p>
+                <label for="opinion">Opinión sobre la tecnología en la educación:</label><br>
+                <textarea id="opinion" name="opinion" rows="4" cols="40" minlength="15" required></textarea>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Enviar encuesta</button>
+        </p>
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Solicitud de Turno para el Taller Mecánico</title>
+</head>
+<body>
+
+    <h1>Solicitud de Turno para Vehículos</h1>
+
+    <form action="#" method="POST">
+
+        <fieldset>
+            <legend>Información del Cliente</legend>
+            <p>
+                <label for="cliente">Nombre del cliente:</label>
+                <input type="text" id="cliente" name="cliente" required>
+            </p>
+            <p>
+                <label for="telefono">Teléfono de contacto:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+            </p>
+            <p>
+                <label for="email_cliente">Email:</label>
+                <input type="email" id="email_cliente" name="email_cliente" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Datos del Vehículo</legend>
+            <p>
+                <label for="marca">Marca del vehículo:</label>
+                <input type="text" id="marca" name="marca" required>
+            </p>
+            <p>
+                <label for="modelo">Modelo del vehículo:</label>
+                <input type="text" id="modelo" name="modelo" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Detalles del Servicio</legend>
+            
+            <p>Tipo de servicio requerido:</p>
+            <label>
+                <input type="radio" name="servicio" value="aceite" required> Cambio de aceite
+            </label><br>
+            <label>
+                <input type="radio" name="servicio" value="revision"> Revisión general
+            </label><br>
+            <label>
+                <input type="radio" name="servicio" value="frenos"> Frenos
+            </label><br>
+            <label>
+                <input type="radio" name="servicio" value="otro"> Otro
+            </label>
+
+            <p>Servicios adicionales:</p>
+            <label>
+                <input type="checkbox" name="adicionales" value="lavado"> Lavado del vehículo
+            </label><br>
+            <label>
+                <input type="checkbox" name="adicionales" value="electrica"> Revisión eléctrica
+            </label><br>
+            <label>
+                <input type="checkbox" name="adicionales" value="diagnostico"> Diagnóstico computarizado
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Turno y Diagnóstico</legend>
+            <p>
+                <label for="fecha_turno">Fecha deseada para el turno:</label>
+                <input type="date" id="fecha_turno" name="fecha_turno" required>
+            </p>
+            <p>
+                <label for="problema">Comentarios o descripción del problema:</label><br>
+                <textarea id="problema" name="problema" rows="4" cols="40" minlength="10" required></textarea>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Solicitar Turno</button>
+        </p>
+
+    </form>
+
+</body>
+</html>

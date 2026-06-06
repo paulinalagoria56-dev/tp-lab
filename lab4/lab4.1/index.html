@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Inscripción a Talleres Extracurriculares</title>
+</head>
+<body>
+
+    <h1>Formulario de Inscripción</h1>
+    
+    <form action="#" method="POST">
+        
+        <fieldset>
+            <legend>Datos Personales</legend>
+            
+            <p>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" minlength="3" required>
+            </p>
+            
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+            
+            <p>
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="12">
+            </p>
+            
+            <p>
+                <label for="curso">Curso:</label>
+                <select id="curso" name="curso">
+                    <option value="1">1°</option>
+                    <option value="2">2°</option>
+                    <option value="3">3°</option>
+                    <option value="4">4°</option>
+                    <option value="5">5°</option>
+                    <option value="6">6°</option>
+                    <option value="7">7°</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferencias de Cursada</legend>
+            
+            <p>Turno:</p>
+            <label>
+                <input type="radio" name="turno" value="manana"> Mañana
+            </label>
+            <label>
+                <input type="radio" name="turno" value="tarde"> Tarde
+            </label>
+
+            <p>Talleres de interés:</p>
+            <label>
+                <input type="checkbox" name="talleres" value="programacion"> Programación
+            </label><br>
+            <label>
+                <input type="checkbox" name="talleres" value="robotica"> Robótica
+            </label><br>
+            <label>
+                <input type="checkbox" name="talleres" value="diseno_web"> Diseño Web
+            </label><br>
+            <label>
+                <input type="checkbox" name="talleres" value="electronica"> Electrónica
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Información Adicional</legend>
+            
+            <p>
+                <label for="fecha_inscripcion">Fecha de inscripción:</label>
+                <input type="date" id="fecha_inscripcion" name="fecha_inscripcion">
+            </p>
+            
+            <p>
+                <label for="comentarios">Comentarios adicionales:</label><br>
+                <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Inscribirse</button>
+        </p>
+
+    </form>
+
+</body>
+</html>
